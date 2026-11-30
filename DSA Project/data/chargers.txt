@@ -1,0 +1,3 @@
+# Charging Stations: StationID | LocationID (type CHARGING) | TotalSlots
+C01 | L15 | 1
+C02 | L16 | 2

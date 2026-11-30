@@ -1,0 +1,13 @@
+# Products: ProductID | Name | UnitWeight(kg) | ReorderLevel
+P101 | Wireless Keyboard | 1.5 | 10
+P102 | Optical Mouse | 0.5 | 15
+P103 | USB-C Docking Hub | 1.0 | 8
+P104 | Wi-Fi 6 Router | 2.0 | 10
+P105 | External SSD 1TB | 0.5 | 12
+P106 | Surge Protector | 2.5 | 8
+P107 | LED Desk Monitor 24in | 6.0 | 6
+P108 | Ergonomic Chair Base | 12.0 | 4
+P109 | Gaming Headset | 1.0 | 10
+P110 | Smart Speaker | 2.0 | 8
+P111 | Laser Printer | 14.0 | 3
+P112 | Graphics Tablet Pro | 3.0 | 10

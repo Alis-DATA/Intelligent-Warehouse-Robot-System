@@ -1,0 +1,26 @@
+# Warehouse Pathways: Loc1 | Loc2 | Distance | Status (OPEN/BLOCKED)
+L01 | L02 | 3 | OPEN
+L01 | L03 | 5 | OPEN
+L01 | L15 | 4 | OPEN
+L02 | L04 | 4 | OPEN
+L02 | L06 | 6 | OPEN
+L03 | L04 | 2 | OPEN
+L03 | L05 | 4 | OPEN
+L04 | L07 | 5 | OPEN
+L05 | L08 | 5 | OPEN
+L05 | L16 | 6 | OPEN
+L06 | L08 | 3 | OPEN
+L06 | L09 | 4 | OPEN
+L07 | L09 | 3 | OPEN
+L07 | L10 | 6 | OPEN
+L08 | L11 | 5 | OPEN
+L08 | L12 | 4 | OPEN
+L09 | L12 | 5 | OPEN
+L10 | L11 | 4 | OPEN
+L10 | L13 | 3 | OPEN
+L11 | L14 | 4 | OPEN
+L12 | L14 | 3 | OPEN
+L12 | L15 | 7 | OPEN
+L13 | L14 | 5 | OPEN
+L13 | L16 | 4 | OPEN
+L04 | L06 | 3 | BLOCKED

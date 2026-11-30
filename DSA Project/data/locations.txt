@@ -1,0 +1,17 @@
+# Warehouse Locations: LocationID | Type (RACK/PACKING/CHARGING) | Name
+L01 | PACKING | Main Packing Station A
+L02 | RACK | Aisle 1 - Electronics
+L03 | RACK | Aisle 1 - Accessories
+L04 | RACK | Aisle 2 - Peripherals
+L05 | RACK | Aisle 2 - Office Supplies
+L06 | RACK | Aisle 3 - Networking
+L07 | RACK | Aisle 3 - Storage Media
+L08 | RACK | Aisle 4 - Power & Cables
+L09 | RACK | Aisle 4 - Monitors
+L10 | RACK | Aisle 5 - Furniture Parts
+L11 | RACK | Aisle 5 - Heavy Appliances
+L12 | PACKING | Express Packing Station B
+L13 | RACK | Aisle 6 - Gaming Gear
+L14 | RACK | Aisle 6 - Smart Home
+L15 | CHARGING | North Charging Bay
+L16 | CHARGING | South Charging Bay

@@ -1,0 +1,13 @@
+# Storage Racks Mapping: RackID | LocationID (must be type RACK)
+RK01 | L02
+RK02 | L03
+RK03 | L04
+RK04 | L05
+RK05 | L06
+RK06 | L07
+RK07 | L08
+RK08 | L09
+RK09 | L10
+RK10 | L11
+RK11 | L13
+RK12 | L14
