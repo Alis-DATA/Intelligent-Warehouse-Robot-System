@@ -11,7 +11,7 @@
 | `[Ali Haider Mubarik]` | `24F-0788` | `[Graph, Pathfinding & Core Integration / Console UI]` |
 | `[Talha Rizwan]` | `25F-0830` | `[AVL Product Inventory, Customer Orders & Queue]` |
 | `[Hassan Khalid Chaudry]` | `25F-0669` | `[Robot Fleet, Picking Planner]` |
-| `[Aman Sadiq]` | `25F-0681` | `[Charging, Undo & SFML Visualizer] |
+| `[Aman Sadiq]` | `25F-0681` | [Charging, Undo & SFML Visualizer] |
 
 ---
 
